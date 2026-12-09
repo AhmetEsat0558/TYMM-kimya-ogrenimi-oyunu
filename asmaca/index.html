@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimya Adam Kurtarmaca</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main id="uygulama">
+  <nav id="yol" aria-label="Bulunduğun yer"></nav>
+  <h1 id="baslik">Kimya Adam Kurtarmaca</h1>
+  <p id="alt"></p>
+  <div id="menu"></div>
+  <section id="oyun" hidden>
+    <div id="word"></div>
+    <button id="hint-button" type="button">İpucu göster</button>
+    <div id="hint" aria-live="polite"></div>
+    <div class="sahne">
+      <svg viewBox="0 0 300 330" role="img" aria-label="Darağacı çizimi">
+        <path class="direk" d="M90 20H210V40M90 20V310M30 310H170"/>
+        <circle class="parca" cx="210" cy="70" r="30"/>
+        <path class="parca" d="M210 100V200"/>
+        <path class="parca" d="M210 120L170 170"/>
+        <path class="parca" d="M210 120L250 170"/>
+        <path class="parca" d="M210 200L170 250"/>
+        <path class="parca" d="M210 200L250 250"/>
+      </svg>
+      <div id="wrong-letters"></div>
+    </div>
+    <div id="harfs"></div>
+    <div id="uyari" aria-live="polite"></div>
+    <div id="keyboard"></div>
+  </section>
+  <div id="popup" hidden>
+    <div class="kutu" role="dialog" aria-modal="true">
+      <p id="final-message"></p>
+      <button id="play-button" type="button">Tekrar oyna</button>
+      <button id="menu-button" type="button">Oyun listesine dön</button>
+    </div>
+  </div>
+</main>
+<script src="veriler.js"></script>
+<script src="oyun.js"></script>
+</body>
+</html>
